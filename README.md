@@ -2,7 +2,7 @@
 
 Bot de trading automatico para **Bybit Futures (USDT Perpetual)** que detecta *pumps* (subidas bruscas de precio) y abre posiciones **SHORT** buscando la reversion del movimiento.
 
-> **Aviso:** Este proyecto es experimental y educativo. Operar con apalancamiento implica alto riesgo de perdida. Usalo bajo tu propia responsabilidad y prueba primero con `EXECUTE_REAL_TRADES=false` o en testnet.
+> **Aviso:** Este proyecto es experimental y educativo. Operar con apalancamiento implica alto riesgo de perdida. Úsalo bajo tu propia responsabilidad y prueba primero con `EXECUTE_REAL_TRADES=false` o en testnet, el branch Main son los archivos aprobados, no recomendamos utilizar los archivos de branch Tesnet dichos archivos están en fase de desarrollo y prueba. 
 
 ---
 
