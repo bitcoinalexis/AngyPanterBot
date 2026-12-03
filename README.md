@@ -1,3 +1,6 @@
+# ACTUALIZACIÓN 03/12/2026
+Anexo DB 1DBPumpOpenLongs.db sqlite, no es la DB original de dicho script, pero funciona para visualizar y encontrar el patrón 3 soldados blancos.
+
 # AngyPanterBot - PanterAgentTrading (ModelPamv2Agent)
 
 Bot de trading automatico para **Bybit Futures (USDT Perpetual)** que detecta *pumps* (subidas bruscas de precio) y abre posiciones **SHORT** buscando la reversion del movimiento.
